@@ -7,12 +7,10 @@ public class Problem4 {
 
         for (int i = 0; i < temp.length; i++) {
 
-            // Skip negative glitches
             if (temp[i] < -10) {
                 continue;
             }
 
-            // Check danger temperature
             if (temp[i] > 8) {
 
                 System.out.println("Danger Spike Detected!");
